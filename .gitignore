@@ -1,0 +1,33 @@
+# ===================================================================
+# SECRETS & CREDENTIALS - DO NOT COMMIT
+# ===================================================================
+backend/credentials.json
+backend/token.pkl
+*.env
+
+# ===================================================================
+# PYTHON & VIRTUAL ENVIRONMENT
+# These files will be created inside the backend folder.
+# ===================================================================
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# ===================================================================
+# FLUTTER BUILD ARTIFACTS
+# ===================================================================
+frontend/**/build/
+frontend/**/.dart_tool/
+frontend/**/.flutter-plugins
+frontend/**/.flutter-plugins-dependencies
+frontend/**/.packages
+frontend/**/ios/Pods/
+frontend/**/ios/.symlinks/
+frontend/**/*.iml
+frontend/**/*.idea/
+
+# ===================================================================
+# OS-SPECIFIC FILES
+# ===================================================================
+.DS_Store
+Thumbs.db
