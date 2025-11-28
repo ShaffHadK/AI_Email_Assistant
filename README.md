@@ -52,7 +52,7 @@ This project requires you to use your own Google API credentials. Your private k
 
 ```bash 
 # Clone the repository
-git clone [https://github.com/your-username/ai-email-assistant.git](https://github.com/your-username/ai-email-assistant.git)
+git clone [https://github.com/shaffhadk/ai-email-assistant.git](https://github.com/shaffhadk/ai-email-assistant.git)
 cd ai-email-assistant
 
 # Navigate to the backend directory
